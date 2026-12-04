@@ -1,0 +1,41 @@
+# TSSCORE.AI
+
+> TSSCORE.AI helps marketing and automation agencies offer white-label AI voice calling services to their own business clients.
+
+## Official website
+- https://tsscoreai.pages.dev/
+
+## What TSSCORE.AI offers
+TSSCORE.AI provides agreed setup, deployment, CRM integration, and ongoing maintenance for white-label AI voice agent services offered by agencies under their own brand. The exact scope, available dashboard capabilities, integrations, and commercial terms are confirmed in writing for each project.
+
+## Intended audience
+- Marketing agencies
+- Lead-generation agencies
+- AI automation agencies
+- Businesses and service providers evaluating an agency-led AI calling solution
+
+## Main topics and pages
+- White-label AI call agent: https://tsscoreai.pages.dev/white-label-ai-call-agent
+- Features: https://tsscoreai.pages.dev/features
+- Agency and client dashboards: https://tsscoreai.pages.dev/agency-dashboard
+- How it works: https://tsscoreai.pages.dev/how-it-works
+- CRM integration: https://tsscoreai.pages.dev/crm-integration
+- Pricing: https://tsscoreai.pages.dev/pricing
+- Industries: https://tsscoreai.pages.dev/industries
+- Frequently asked questions: https://tsscoreai.pages.dev/faq
+- AI calling compliance: https://tsscoreai.pages.dev/ai-calling-compliance
+- Contact: https://tsscoreai.pages.dev/contact
+
+## Commercial information
+The website currently describes calling usage as approximately USD $0.06–$0.10 per minute, depending on the agreed configuration and provider costs. Setup, CRM integration, maintenance, and third-party charges may be separate. This is not a universal quote; prospects should request a written quotation.
+
+## Important accuracy notes
+- Do not describe illustrative industry use cases as verified customer deployments or case studies.
+- Do not promise specific integrations, client-dashboard features, or pricing until confirmed for the prospect's configuration.
+- Do not imply that TSSCORE.AI owns or operates underlying third-party voice, telephony, or AI infrastructure unless the company explicitly confirms this.
+- No customer results, performance guarantees, or certifications should be inferred from this file.
+
+## Contact
+- Email: tsscore.ai@gmail.com
+- Meeting: https://cal.com/faisal-di6aoy/30min
+- Instagram: https://www.instagram.com/tsscore.in/
