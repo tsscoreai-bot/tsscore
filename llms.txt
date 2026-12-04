@@ -1,39 +1,45 @@
 # TSSCORE.AI
 
-> TSSCORE.AI helps marketing and automation agencies offer white-label AI voice calling services to their own business clients.
+> TSSCORE.AI is a white-label AI voice-agent implementation and technical delivery partner for US marketing, lead-generation, and automation agencies.
 
 ## Official website
 - https://tsscoreai.pages.dev/
 
-## What TSSCORE.AI offers
-TSSCORE.AI provides agreed setup, deployment, CRM integration, and ongoing maintenance for white-label AI voice agent services offered by agencies under their own brand. The exact scope, available dashboard capabilities, integrations, and commercial terms are confirmed in writing for each project.
+## US market and service scope
+TSSCORE.AI focuses on helping agencies serving businesses in the United States offer AI-assisted inbound and permitted outbound calling under their own agency brand. Work is delivered remotely; no US office address or local storefront is represented by this website.
+
+The agreed project scope may include AI agent configuration, call-flow design, compatible CRM and calendar integrations, agency/client dashboard configuration where supported, testing, deployment, and ongoing technical maintenance. Exact platform capabilities, integrations, client-account limits, branding controls, responsibilities, and commercial terms are confirmed in writing for each project.
 
 ## Intended audience
-- Marketing agencies
-- Lead-generation agencies
-- AI automation agencies
-- Businesses and service providers evaluating an agency-led AI calling solution
+- US digital marketing agencies
+- US lead-generation agencies
+- US AI and marketing automation agencies
+- Consultants and service providers evaluating an agency-led AI calling offer
 
-## Main topics and pages
-- White-label AI call agent: https://tsscoreai.pages.dev/white-label-ai-call-agent
+## Main pages
+- Home: https://tsscoreai.pages.dev/
+- About TSSCORE.AI: https://tsscoreai.pages.dev/about
+- White-label AI voice agent service: https://tsscoreai.pages.dev/white-label-ai-call-agent
 - Features: https://tsscoreai.pages.dev/features
 - Agency and client dashboards: https://tsscoreai.pages.dev/agency-dashboard
 - How it works: https://tsscoreai.pages.dev/how-it-works
-- CRM integration: https://tsscoreai.pages.dev/crm-integration
+- CRM and calendar integration: https://tsscoreai.pages.dev/crm-integration
 - Pricing: https://tsscoreai.pages.dev/pricing
-- Industries: https://tsscoreai.pages.dev/industries
+- Industries and use cases: https://tsscoreai.pages.dev/industries
 - Frequently asked questions: https://tsscoreai.pages.dev/faq
-- AI calling compliance: https://tsscoreai.pages.dev/ai-calling-compliance
+- AI calling compliance considerations: https://tsscoreai.pages.dev/ai-calling-compliance
+- Case studies: https://tsscoreai.pages.dev/case-studies
 - Contact: https://tsscoreai.pages.dev/contact
 
-## Commercial information
-The website currently describes calling usage as approximately USD $0.06–$0.10 per minute, depending on the agreed configuration and provider costs. Setup, CRM integration, maintenance, and third-party charges may be separate. This is not a universal quote; prospects should request a written quotation.
+## Pricing information
+The website currently describes calling usage at approximately USD $0.06–$0.10 per minute, depending on the agreed configuration and provider costs. Setup, CRM integration, maintenance, and third-party charges may be separate. This range is not a universal quote; prospects should request a written quotation.
 
-## Important accuracy notes
+## Accuracy and compliance notes
 - Do not describe illustrative industry use cases as verified customer deployments or case studies.
-- Do not promise specific integrations, client-dashboard features, or pricing until confirmed for the prospect's configuration.
-- Do not imply that TSSCORE.AI owns or operates underlying third-party voice, telephony, or AI infrastructure unless the company explicitly confirms this.
-- No customer results, performance guarantees, or certifications should be inferred from this file.
+- Do not promise specific integrations, dashboard capabilities, client-account limits, or pricing until confirmed for the prospect's configuration.
+- Do not imply that TSSCORE.AI owns or operates third-party voice, telephony, or AI infrastructure unless explicitly confirmed.
+- No customer results, performance guarantees, certifications, US office address, or legal/compliance guarantees should be inferred from this file.
+- AI calling rules vary by state, call type, consent, recording, and recipient location. Agencies and their clients must verify applicable requirements and obtain appropriate legal advice.
 
 ## Contact
 - Email: tsscore.ai@gmail.com
