@@ -136,11 +136,6 @@ ul,ol{margin:0;padding:0}
 .crumbs li + li::before{content:"/";margin-right:var(--space-2)}
 .crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
 
-/* Waveform visual (pure CSS) */
-.wave{display:flex;align-items:center;gap:3px;height:9rem;border:1px solid var(--black);padding:var(--space-6);position:relative}
-.wave i{flex:1;background:var(--black);height:calc(var(--h) * 1%);min-height:2px;transform-origin:center;animation:pulse 2.4s var(--ease) infinite;animation-delay:calc(var(--d) * -1s)}
-@keyframes pulse{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.35)}}
-.wave-label{position:absolute;top:-.7em;left:var(--space-4);background:var(--white);padding-inline:var(--space-2);font-size:var(--text-xs);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .hero-panel{display:grid;gap:var(--space-4);align-content:center}
 .spec{border:1px solid var(--black);display:grid;grid-template-columns:1fr 1fr}
 .spec div{padding:var(--space-4) var(--space-5);border-top:1px solid var(--black)}
@@ -414,7 +409,6 @@ input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{b
      <div class="btn-row"><a class="btn" href="https://cal.com/faisal-di6aoy/30min" target="_blank" rel="noopener noreferrer">Start Your Free Agency Partnership <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span class="sr-only"> (opens Cal.com in a new tab)</span></a><a class="btn btn--ghost" href="/how-it-works">See How It Works</a></div>
    </div>
    <div class="hero-panel">
-    <div class="wave" aria-hidden="true"><span class="wave-label">Live call</span><i style="--h:38;--d:0"></i><i style="--h:62;--d:0.3"></i><i style="--h:80;--d:0.6"></i><i style="--h:54;--d:0.8999999999999999"></i><i style="--h:92;--d:1.2"></i><i style="--h:70;--d:1.5"></i><i style="--h:44;--d:1.7999999999999998"></i><i style="--h:28;--d:2.1"></i><i style="--h:58;--d:0"></i><i style="--h:86;--d:0.3"></i><i style="--h:100;--d:0.6"></i><i style="--h:74;--d:0.8999999999999999"></i><i style="--h:48;--d:1.2"></i><i style="--h:66;--d:1.5"></i><i style="--h:90;--d:1.7999999999999998"></i><i style="--h:60;--d:2.1"></i><i style="--h:36;--d:0"></i><i style="--h:52;--d:0.3"></i><i style="--h:78;--d:0.6"></i><i style="--h:96;--d:0.8999999999999999"></i><i style="--h:68;--d:1.2"></i><i style="--h:42;--d:1.5"></i><i style="--h:30;--d:1.7999999999999998"></i><i style="--h:56;--d:2.1"></i><i style="--h:82;--d:0"></i><i style="--h:64;--d:0.3"></i><i style="--h:46;--d:0.6"></i><i style="--h:72;--d:0.8999999999999999"></i><i style="--h:88;--d:1.2"></i><i style="--h:50;--d:1.5"></i><i style="--h:34;--d:1.7999999999999998"></i><i style="--h:60;--d:2.1"></i></div>
     <dl class="spec"><div><dt>Start your agency</dt><dd>$0 — join for free</dd></div><div><dt>Technical work</dt><dd>We build and manage everything</dd></div><div><dt>Platform subscription</dt><dd>None</dd></div><div><dt>White-label dashboard</dt><dd>Included at no extra charge</dd></div><div><dt>Calling usage</dt><dd>From $0.06 per minute</dd></div><div><dt>Your role</dt><dd>Bring clients and sell the service</dd></div></dl>
   </div>
 </div></section>
