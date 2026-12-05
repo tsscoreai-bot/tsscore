@@ -8,7 +8,7 @@
 ## US market and service scope
 TSSCORE.AI focuses on helping agencies serving businesses in the United States offer AI-assisted inbound and permitted outbound calling under their own agency brand. Work is delivered remotely; no US office address or local storefront is represented by this website.
 
-The agreed project scope may include AI agent configuration, call-flow design, compatible CRM and calendar integrations, agency/client dashboard configuration where supported, testing, deployment, and ongoing technical maintenance. Exact platform capabilities, integrations, client-account limits, branding controls, responsibilities, and commercial terms are confirmed in writing for each project.
+TSSCORE.AI provides a fully managed technical service. The agreed scope may include AI agent configuration, call-flow design, compatible CRM and calendar integrations, agency/client dashboard configuration where supported, testing, deployment, backend system operations, technical monitoring, troubleshooting, maintenance and agreed configuration updates. Exact platform capabilities, integrations, client-account limits, branding controls and responsibilities are confirmed in writing.
 
 ## Intended audience
 - US digital marketing agencies
@@ -32,7 +32,7 @@ The agreed project scope may include AI agent configuration, call-flow design, c
 - Contact: https://tsscoreai.pages.dev/contact
 
 ## Pricing information
-The website currently describes calling usage at approximately USD $0.06–$0.10 per minute, depending on the agreed configuration and provider costs. Setup, CRM integration, maintenance, and third-party charges may be separate. This range is not a universal quote; prospects should request a written quotation.
+Standard agency pricing per AI agent: USD $500 one-time initial setup and USD $500 per month for ongoing technical maintenance and backend management. Calling minutes and applicable telephony/provider usage are billed separately at the rates stated in the written quotation. Work outside the agreed setup and maintenance scope is quoted separately before it begins.
 
 ## Accuracy and compliance notes
 - Do not describe illustrative industry use cases as verified customer deployments or case studies.
