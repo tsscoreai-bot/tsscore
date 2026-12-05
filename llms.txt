@@ -32,7 +32,12 @@ TSSCORE.AI provides a fully managed technical service. The agreed scope may incl
 - Contact: https://tsscoreai.pages.dev/contact
 
 ## Pricing information
-Standard agency pricing per AI agent: USD $500 one-time initial setup and USD $500 per month for ongoing technical maintenance and backend management. Calling minutes and applicable telephony/provider usage are billed separately at the rates stated in the written quotation. Work outside the agreed setup and maintenance scope is quoted separately before it begins.
+Standard agency pricing per AI agent:
+- USD $500 one-time initial setup.
+- USD $500 per month for ongoing technical maintenance and backend management.
+- Calling usage: USD $0.06–$0.10 per minute, depending on configuration and provider costs.
+
+Calling usage is billed separately from setup and monthly maintenance. Work outside the agreed setup and maintenance scope is quoted separately before it begins.
 
 ## Accuracy and compliance notes
 - Do not describe illustrative industry use cases as verified customer deployments or case studies.
