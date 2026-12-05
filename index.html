@@ -124,9 +124,10 @@ ul,ol{margin:0;padding:0}
 /* Hero */
 .hero{padding-block:clamp(var(--space-8),4vw,var(--space-16)) clamp(var(--space-12),7vw,var(--space-20))}
 .hero-grid{display:grid;gap:var(--space-12);grid-template-columns:1fr}
-.hero h1{font-size:var(--text-3xl);line-height:.98;letter-spacing:-.02em;margin-top:var(--space-6)}
-.hero .lede{font-size:var(--text-lg);line-height:1.45;max-width:40ch;margin-top:var(--space-6)}
-.hero .btn-row{margin-top:var(--space-8)}
+.hero h1{font-size:clamp(2.35rem,3.4vw,4rem);line-height:1.02;letter-spacing:-.025em;margin-top:var(--space-4);max-width:16ch}
+.hero .lede{font-size:var(--text-base);line-height:1.55;max-width:48ch;margin-top:var(--space-5)}
+.hero .hero-note{font-size:var(--text-sm);line-height:1.55;max-width:52ch;margin-top:var(--space-4)}
+.hero .btn-row{margin-top:var(--space-6)}
 .page-hero{padding-block:clamp(var(--space-12),7vw,var(--space-20)) clamp(var(--space-10),5vw,var(--space-16))}
 .page-hero h1{font-size:var(--text-2xl);margin-top:var(--space-5);max-width:22ch}
 .page-hero .lede{font-size:var(--text-lg);line-height:1.5;max-width:52ch;margin-top:var(--space-5)}
@@ -408,9 +409,8 @@ input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{b
   <div>
     <p class="eyebrow">A free-to-start white-label AI voice agency partnership</p>
      <h1>Start Your Own AI Voice Agent Agency for Free.</h1>
-     <p class="lede"><strong>No upfront cost. No technical work. No platform to learn.</strong> You bring the clients and sell AI voice agents under your own agency brand. TSSCORE.AI builds every agent, sets up the integrations and white-label dashboard, launches it, and handles ongoing technical management. You focus on winning clients and looking after the relationship—we handle the technology.</p>
-     <p class="muted"><strong>Start at $0.</strong> Join free, pitch the service to your clients, and pay us only after you bring your first client. No joining fee and no platform subscription. White-label dashboard access is included. Calling usage starts from <strong>$0.06 per minute</strong> (configuration-dependent).</p>
-     <p class="muted">Your part is simple: find clients and sell the service. We take care of the AI agent build, setup, deployment, monitoring, troubleshooting and ongoing maintenance.</p>
+     <p class="lede">You bring clients and sell AI voice agents under your brand. We build, launch and manage each agent—including integrations and dashboard setup.</p>
+     <p class="muted hero-note"><strong>Start at $0.</strong> No joining fee or platform subscription. Pay only after you bring a client. White-label dashboard included; calling from <strong>$0.06/min</strong> (configuration-dependent).</p>
      <div class="btn-row"><a class="btn" href="https://cal.com/faisal-di6aoy/30min" target="_blank" rel="noopener noreferrer">Start Your Free Agency Partnership <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h10M9 4l4 4-4 4"/></svg><span class="sr-only"> (opens Cal.com in a new tab)</span></a><a class="btn btn--ghost" href="/how-it-works">See How It Works</a></div>
    </div>
    <div class="hero-panel">
