@@ -384,6 +384,81 @@ input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{b
 }
 @media print{.site-header,.mobile-cta,.site-footer,.consent{display:none}}
 @media (max-width:59.99rem){.toc{order:-1;position:static!important}}
+
+/* FINQORA-inspired visual draft — design only, original TSSCORE content preserved */
+:root{
+ --black:#07120f;--white:#f7faf7;--ink-muted:rgba(247,250,247,.72);
+ --ink-faint:rgba(7,18,15,.13);--ink-wash:rgba(7,18,15,.035);
+ --paper-muted:rgba(247,250,247,.72);--paper-faint:rgba(247,250,247,.18);
+ --mint:#b8f36b;--mint-soft:#e9f8d8;--green:#164d39;--green-deep:#09251d;
+ --font-display:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --font-body:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --radius:20px;--ease:cubic-bezier(.2,.8,.2,1);
+}
+body{background:#f5f8f5;color:#0a1914;font-family:var(--font-body)}
+h1,h2,h3,h4{letter-spacing:-.035em}
+.site-header{background:rgba(7,18,15,.96);color:#f7faf7;border:0;box-shadow:0 1px 0 rgba(255,255,255,.1)}
+.site-header .wrap{min-height:76px}
+.brand{font-weight:800;letter-spacing:-.045em}
+.nav-link{color:#e5eee8}
+.nav-link:hover,.nav-link[aria-current=page]{color:var(--mint);text-decoration:none}
+.menu-toggle{border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;background:transparent!important;border-radius:12px}
+.nav{background:#07120f!important;border-color:rgba(255,255,255,.12)!important}
+.nav-list>li{border-color:rgba(255,255,255,.12)!important}
+.hero{background:radial-gradient(ellipse at 78% 25%,rgba(184,243,107,.16),transparent 36%),linear-gradient(135deg,#07120f 0%,#0b2b20 56%,#123c2b 100%);color:#f7faf7;padding-block:clamp(4.5rem,9vw,8rem);border:0}
+.hero .eyebrow,.hero .muted,.hero .lede,.hero .hero-note{color:rgba(247,250,247,.76)}
+.hero h1{font-size:clamp(2.8rem,5.8vw,5.8rem);letter-spacing:-.065em;max-width:13ch}
+.hero h1 em,.hero h1 strong{color:var(--mint)}
+.hero .btn{background:var(--mint);color:#07120f;border:1px solid var(--mint);border-radius:999px;font-weight:800;box-shadow:none}
+.hero .btn:hover{background:#d1ff92;transform:translateY(-2px)}
+.hero .btn--ghost{background:transparent;color:#f7faf7;border-color:rgba(247,250,247,.38)}
+.hero-panel{background:linear-gradient(145deg,#123c2d,#071b15);border:1px solid rgba(184,243,107,.35);border-radius:26px;padding:clamp(1.3rem,3vw,2.2rem);box-shadow:0 28px 80px rgba(0,0,0,.3);color:#f7faf7}
+.hero-panel .spec{gap:0}
+.hero-panel .spec>div{border-color:rgba(247,250,247,.15)}
+.hero-panel .spec dt{color:#a8c2b3}
+.hero-panel .spec dd{color:#f7faf7}
+.wave i{background:var(--mint)!important;border-radius:99px}
+.wave-label{color:var(--mint)!important}
+.section{background:#f5f8f5;border-color:#e1e9e2;padding-block:clamp(4rem,8vw,7rem)}
+.section:nth-of-type(even){background:#fff}
+.section.invert{background:#081811;color:#f7faf7;border-color:rgba(255,255,255,.12)}
+.section.invert .muted{color:rgba(247,250,247,.7)}
+.sec-num,.eyebrow{color:#397a4f}
+.invert .sec-num,.invert .eyebrow{color:var(--mint)}
+.sec-head h2,.section h2{letter-spacing:-.055em}
+.grid{gap:14px;border:0}
+.grid>*{border:1px solid #e1e9e2!important;border-radius:20px;background:#fff;padding:clamp(1.25rem,2.5vw,2rem);box-shadow:0 8px 28px rgba(13,40,25,.045);transition:transform .22s,box-shadow .22s}
+.grid>*:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(13,40,25,.1)}
+.card h3{letter-spacing:-.035em}
+.tag{border-radius:99px;border-color:#c7d8cb}
+.tag--solid{background:#0c2a1d;color:var(--mint);border-color:#0c2a1d}
+.btn{border-radius:999px;background:#0b2a1e;color:#f7faf7;border:1px solid #0b2a1e;padding:.85rem 1.25rem;font-weight:750;box-shadow:0 8px 20px rgba(7,30,19,.12)}
+.btn:hover{background:#174b35;border-color:#174b35;transform:translateY(-2px)}
+.btn--ghost{background:transparent;color:#0b2a1e;border-color:#b8c9bc;box-shadow:none}
+.invert .btn{background:var(--mint);border-color:var(--mint);color:#07120f}
+.invert .btn--ghost{background:transparent;color:#f7faf7;border-color:rgba(255,255,255,.3)}
+.list-check li{border-color:rgba(247,250,247,.17)}
+.notice{border:1px solid #dce7de;border-radius:18px;background:#fff}
+.notice--draft{background:#0b2a1e;color:#f7faf7;border-color:#0b2a1e;border-radius:18px}
+.steps>li{border-color:rgba(255,255,255,.18)}
+.dg-node{border:1px solid rgba(255,255,255,.22);border-radius:14px}
+.dg-node--solid{background:var(--mint);color:#07120f;border-color:var(--mint);border-radius:14px}
+.rate-figure{color:var(--mint);letter-spacing:-.06em}
+.table-wrap{border:1px solid #dce7de;border-radius:16px;overflow:hidden}
+thead th{background:#0b2a1e;color:#f7faf7}
+th,td{border-color:#e2eae3}
+.calc{border:1px solid #dce7de;border-radius:20px;overflow:hidden}
+.calc-out{background:#0b2a1e;color:#f7faf7}
+.calc-out .calc-legend{color:var(--mint)}
+.site-footer{background:#06140f;color:#f7faf7;border-top:1px solid rgba(184,243,107,.2)}
+.site-footer .muted,.footer-base{color:rgba(247,250,247,.62)}
+.site-footer a:hover{color:var(--mint)}
+.mobile-cta{background:#07120f;border:0;box-shadow:0 -8px 30px rgba(0,0,0,.15)}
+.mobile-cta a{border-radius:999px;border-color:rgba(255,255,255,.3)}
+.mobile-cta a.primary{background:var(--mint);color:#07120f;border-color:var(--mint)}
+:focus-visible{outline:3px solid #83c94e;outline-offset:3px}
+@media(max-width:79.99rem){.nav-link{color:#f7faf7}.submenu a{border-color:rgba(255,255,255,.14)!important}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tsscoreai.pages.dev/#org","name":"TSSCORE.AI","url":"https://tsscoreai.pages.dev/","description":"Fully managed white-label AI voice agents for agencies, including setup, deployment, backend operations, integrations, monitoring and ongoing technical maintenance.","email":"tsscore.ai@gmail.com","sameAs":["https://www.instagram.com/tsscore.in/"],"contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"tsscore.ai@gmail.com","telephone":"+918534803841"}],"areaServed":{"@type":"Country","name":"United States"}},{"@type":"WebSite","@id":"https://tsscoreai.pages.dev/#website","url":"https://tsscoreai.pages.dev/","name":"TSSCORE.AI","publisher":{"@id":"https://tsscoreai.pages.dev/#org"},"inLanguage":"en-US"},{"@type":"Service","@id":"https://tsscoreai.pages.dev/white-label-ai-call-agent#service","name":"White-label AI voice agent setup for agencies","serviceType":"Fully managed white-label AI voice agent setup, deployment, backend operations and ongoing technical maintenance","url":"https://tsscoreai.pages.dev/white-label-ai-call-agent","description":"TSSCORE.AI helps marketing and automation agencies offer AI voice calling under their own brand. We manage agreed setup, deployment, backend operations, compatible integrations, monitoring, troubleshooting and ongoing technical maintenance.","provider":{"@id":"https://tsscoreai.pages.dev/#org"},"audience":{"@type":"Audience","audienceType":"Marketing and automation agencies"},"areaServed":{"@type":"Country","name":"United States"}}]}</script>
 </head>
