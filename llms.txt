@@ -17,19 +17,19 @@ TSSCORE.AI provides a fully managed technical service. The agreed scope may incl
 - Consultants and service providers evaluating an agency-led AI calling offer
 
 ## Main pages
-- Home: https://tsscoreai.pages.dev/
-- About TSSCORE.AI: https://tsscoreai.pages.dev/about
-- White-label AI voice agent service: https://tsscoreai.pages.dev/white-label-ai-call-agent
-- Features: https://tsscoreai.pages.dev/features
-- Agency and client dashboards: https://tsscoreai.pages.dev/agency-dashboard
-- How it works: https://tsscoreai.pages.dev/how-it-works
-- CRM and calendar integration: https://tsscoreai.pages.dev/crm-integration
-- Pricing: https://tsscoreai.pages.dev/pricing
-- Industries and use cases: https://tsscoreai.pages.dev/industries
-- Frequently asked questions: https://tsscoreai.pages.dev/faq
-- AI calling compliance considerations: https://tsscoreai.pages.dev/ai-calling-compliance
-- Case studies: https://tsscoreai.pages.dev/case-studies
-- Contact: https://tsscoreai.pages.dev/contact
+- [Home](https://tsscoreai.pages.dev/)
+- [About TSSCORE.AI](https://tsscoreai.pages.dev/about)
+- [White-label AI voice agent service](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [Features](https://tsscoreai.pages.dev/features)
+- [Agency and client dashboards](https://tsscoreai.pages.dev/agency-dashboard)
+- [How it works](https://tsscoreai.pages.dev/how-it-works)
+- [CRM and calendar integration](https://tsscoreai.pages.dev/crm-integration)
+- [Pricing](https://tsscoreai.pages.dev/pricing)
+- [Industries and use cases](https://tsscoreai.pages.dev/industries)
+- [Frequently asked questions](https://tsscoreai.pages.dev/faq)
+- [AI calling compliance considerations](https://tsscoreai.pages.dev/ai-calling-compliance)
+- [Case studies](https://tsscoreai.pages.dev/case-studies)
+- [Contact](https://tsscoreai.pages.dev/contact)
 
 ## Pricing information
 Agency partnership and pricing:
