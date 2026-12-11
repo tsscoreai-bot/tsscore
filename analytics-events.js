@@ -9,10 +9,8 @@
   }
 
   function sendEvent(name, params) {
-    if (!hasAnalyticsConsent()) return;
-    window.dataLayer = window.dataLayer || [];
-    // Queue in the same format used by gtag(), including when gtag.js is still loading.
-    window.dataLayer.push([ 'event', name, params || {} ]);
+    if (!hasAnalyticsConsent() || typeof window.gtag !== 'function') return;
+    window.gtag('event', name, params || {});
   }
 
   document.addEventListener('click', function (event) {
