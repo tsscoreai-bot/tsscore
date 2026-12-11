@@ -5,7 +5,7 @@
   'use strict';
 
   function hasAnalyticsConsent() {
-    return /(?:^|;\\s*)tss_consent=granted/.test(document.cookie);
+    return /(?:^|;\s*)tss_consent=granted/.test(document.cookie);
   }
 
   function sendEvent(name, params) {
@@ -22,9 +22,9 @@
     var href = (link.getAttribute('href') || '').trim();
     if (!href) return;
 
-    if (/^https?:\\/\\/(?:www\\.)?cal\\.com\\//i.test(href)) {
+    if (/^https?:\/\/(?:www\.)?cal\.com\//i.test(href)) {
       sendEvent('book_meeting_click', { link_url: href, link_text: (link.textContent || '').trim().slice(0, 100) });
-    } else if (/^https?:\\/\\/wa\\.me\\//i.test(href)) {
+    } else if (/^https?:\/\/wa\.me\//i.test(href)) {
       sendEvent('contact_click', { contact_method: 'whatsapp', link_url: href });
     } else if (/^mailto:/i.test(href)) {
       sendEvent('contact_click', { contact_method: 'email' });
