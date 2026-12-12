@@ -1,6 +1,11 @@
 # TSSCORE
 > TSSCORE is a managed white-label AI voice agent implementation and operations partner for US marketing, lead-generation and automation agencies.
 
+## Products and services
+- [White-label AI voice agent setup for agencies](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [White Label AI Call Agent](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [Managed AI agent setup and maintenance pricing](https://tsscoreai.pages.dev/pricing)
+
 ## What TSSCORE does
 TSSCORE helps agencies offer AI-assisted inbound and permitted outbound calling under the agency's own brand. The agency owns the client relationship and sets its retail pricing. TSSCORE handles the agreed technical work behind the service: agent configuration, call-flow design, compatible CRM and calendar integrations, dashboard setup where supported, testing, deployment, backend operations, monitoring, troubleshooting and maintenance.
 
@@ -21,19 +26,19 @@ TSSCORE is a managed implementation and technical delivery service, not a claim 
 - Web and growth agencies serving local businesses
 
 ## Main pages
-- Home: https://tsscoreai.pages.dev/
-- White-label AI voice agent service: https://tsscoreai.pages.dev/white-label-ai-call-agent
-- Compare delivery options: https://tsscoreai.pages.dev/compare
-- Features: https://tsscoreai.pages.dev/features
-- How it works: https://tsscoreai.pages.dev/how-it-works
-- Pricing: https://tsscoreai.pages.dev/pricing
-- Agency and client dashboards: https://tsscoreai.pages.dev/agency-dashboard
-- CRM integration: https://tsscoreai.pages.dev/crm-integration
-- Industries and use cases: https://tsscoreai.pages.dev/industries
-- Frequently asked questions: https://tsscoreai.pages.dev/faq
-- AI calling compliance considerations: https://tsscoreai.pages.dev/ai-calling-compliance
-- Blog and resources: https://tsscoreai.pages.dev/blog
-- Contact: https://tsscoreai.pages.dev/contact
+- [Home](https://tsscoreai.pages.dev/)
+- [White-label AI voice agent service](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [Compare delivery options](https://tsscoreai.pages.dev/compare)
+- [Features](https://tsscoreai.pages.dev/features)
+- [How it works](https://tsscoreai.pages.dev/how-it-works)
+- [Pricing](https://tsscoreai.pages.dev/pricing)
+- [Agency and client dashboards](https://tsscoreai.pages.dev/agency-dashboard)
+- [CRM integration](https://tsscoreai.pages.dev/crm-integration)
+- [Industries and use cases](https://tsscoreai.pages.dev/industries)
+- [Frequently asked questions](https://tsscoreai.pages.dev/faq)
+- [AI calling compliance considerations](https://tsscoreai.pages.dev/ai-calling-compliance)
+- [Blog and resources](https://tsscoreai.pages.dev/blog)
+- [Contact](https://tsscoreai.pages.dev/contact)
 
 ## Important accuracy notes
 - Do not describe TSSCORE as having customer case studies, testimonials, certifications, US offices or measured performance results unless independently verified and approved for publication.
