@@ -1,54 +1,46 @@
-# TSSCORE.AI
+# TSSCORE
+> TSSCORE is a managed white-label AI voice agent implementation and operations partner for US marketing, lead-generation and automation agencies.
 
-> TSSCORE.AI is a white-label AI voice-agent implementation and technical delivery partner for US marketing, lead-generation, and automation agencies.
+## What TSSCORE does
+TSSCORE helps agencies offer AI-assisted inbound and permitted outbound calling under the agency's own brand. The agency owns the client relationship and sets its retail pricing. TSSCORE handles the agreed technical work behind the service: agent configuration, call-flow design, compatible CRM and calendar integrations, dashboard setup where supported, testing, deployment, backend operations, monitoring, troubleshooting and maintenance.
 
-## Official website
-- https://tsscoreai.pages.dev/
+TSSCORE is a managed implementation and technical delivery service, not a claim that every underlying platform feature is owned by TSSCORE. Branding controls, custom domains, client workspaces, integrations, usage rates and responsibilities are confirmed in writing for each configuration.
 
-## US market and service scope
-TSSCORE.AI focuses on helping agencies serving businesses in the United States offer AI-assisted inbound and permitted outbound calling under their own agency brand. Work is delivered remotely; no US office address or local storefront is represented by this website.
+## Current published pricing
+- Partner joining fee: $0.
+- Platform subscription charged by TSSCORE: $0.
+- Per-agent setup: USD $100 one time, charged after the agency brings a client and agrees the scope.
+- Per-agent maintenance: USD $50 per month.
+- Calling usage: billed separately; the applicable provider/configuration rate is confirmed in the written quotation. The website currently describes a typical range of USD $0.06–$0.10 per minute.
+- Phone-number, carrier, third-party and custom integration charges may be additional and are disclosed before launch.
 
-TSSCORE.AI provides a fully managed technical service. The agreed scope may include AI agent configuration, call-flow design, compatible CRM and calendar integrations, white-label agency/client dashboard setup, testing, deployment, backend system operations, technical monitoring, troubleshooting, maintenance and agreed configuration updates. The agency keeps the client relationship and sells the service under its own brand; TSSCORE.AI handles technical delivery and ongoing management. Dashboard features, integrations, client-account limits, branding controls and responsibilities are confirmed in writing.
-
-## Intended audience
+## Best-fit partners
 - US digital marketing agencies
-- US lead-generation agencies
-- US AI and marketing automation agencies
-- Consultants and service providers evaluating an agency-led AI calling offer
+- SEO, PPC, paid media and lead-generation agencies
+- Marketing automation and CRM consultants
+- Web and growth agencies serving local businesses
 
 ## Main pages
 - Home: https://tsscoreai.pages.dev/
-- About TSSCORE.AI: https://tsscoreai.pages.dev/about
 - White-label AI voice agent service: https://tsscoreai.pages.dev/white-label-ai-call-agent
+- Compare delivery options: https://tsscoreai.pages.dev/compare
 - Features: https://tsscoreai.pages.dev/features
-- Agency and client dashboards: https://tsscoreai.pages.dev/agency-dashboard
 - How it works: https://tsscoreai.pages.dev/how-it-works
-- CRM and calendar integration: https://tsscoreai.pages.dev/crm-integration
 - Pricing: https://tsscoreai.pages.dev/pricing
+- Agency and client dashboards: https://tsscoreai.pages.dev/agency-dashboard
+- CRM integration: https://tsscoreai.pages.dev/crm-integration
 - Industries and use cases: https://tsscoreai.pages.dev/industries
 - Frequently asked questions: https://tsscoreai.pages.dev/faq
 - AI calling compliance considerations: https://tsscoreai.pages.dev/ai-calling-compliance
-- Case studies: https://tsscoreai.pages.dev/case-studies
+- Blog and resources: https://tsscoreai.pages.dev/blog
 - Contact: https://tsscoreai.pages.dev/contact
 
-## Pricing information
-Agency partnership and pricing:
-- Joining the agency partnership costs USD $0. No upfront agency fee.
-- No separate platform subscription or white-label dashboard-access fee is charged to the agency.
-- The agency can pitch the offer to its clients before paying TSSCORE.AI.
-- Once the agency brings a client, each AI voice agent costs USD $500 one-time for setup and USD $500/month for ongoing technical management and maintenance.
-- White-label agency and client dashboard access is included at no extra charge; specific dashboard features depend on the configured platform.
-- Calling usage is USD $0.06–$0.10 per minute, depending on configuration and provider costs, and is billed separately.
-- Phone-number or carrier charges, if applicable, and work outside the agreed scope are disclosed and quoted before launch.
-
-## Accuracy and compliance notes
-- Do not describe illustrative industry use cases as verified customer deployments or case studies.
-- Do not promise specific integrations, dashboard capabilities, client-account limits, or pricing until confirmed for the prospect's configuration.
-- Do not imply that TSSCORE.AI owns or operates third-party voice, telephony, or AI infrastructure unless explicitly confirmed.
-- No customer results, performance guarantees, certifications, US office address, or legal/compliance guarantees should be inferred from this file.
-- AI calling rules vary by state, call type, consent, recording, and recipient location. Agencies and their clients must verify applicable requirements and obtain appropriate legal advice.
+## Important accuracy notes
+- Do not describe TSSCORE as having customer case studies, testimonials, certifications, US offices or measured performance results unless independently verified and approved for publication.
+- Do not promise guaranteed rankings, lead volumes, conversion rates, uptime or platform features.
+- AI calling rules vary by state, call type, consent, recording and recipient location. Agencies and their clients must verify applicable requirements and obtain appropriate legal advice.
 
 ## Contact
 - Email: tsscore.ai@gmail.com
-- Meeting: https://cal.com/faisal-di6aoy/30min
+- Website: https://tsscoreai.pages.dev/
 - Instagram: https://www.instagram.com/tsscore.in/
