@@ -1,51 +1,226 @@
-# TSSCORE
-> TSSCORE is a managed white-label AI voice agent implementation and operations partner for US marketing, lead-generation and automation agencies.
+# TSSCORE AI
 
-## Products and services
-- [White-label AI voice agent setup for agencies](https://tsscoreai.pages.dev/white-label-ai-call-agent)
-- [White Label AI Call Agent](https://tsscoreai.pages.dev/white-label-ai-call-agent)
-- [Managed AI agent setup and maintenance pricing](https://tsscoreai.pages.dev/pricing)
+> TSSCORE AI is a managed white-label AI voice agent implementation and backend operations partner for US marketing, lead-generation, and automation agencies. Agencies can offer AI call agents under their own brand while TSSCORE AI handles agreed technical setup, deployment, and ongoing maintenance.
 
-## What TSSCORE does
-TSSCORE helps agencies offer AI-assisted inbound and permitted outbound calling under the agency's own brand. The agency owns the client relationship and sets its retail pricing. TSSCORE handles the agreed technical work behind the service: agent configuration, call-flow design, compatible CRM and calendar integrations, dashboard setup where supported, testing, deployment, backend operations, monitoring, troubleshooting and maintenance.
+## Key Facts
 
-TSSCORE is a managed implementation and technical delivery service, not a claim that every underlying platform feature is owned by TSSCORE. Branding controls, custom domains, client workspaces, integrations, usage rates and responsibilities are confirmed in writing for each configuration.
+- **Brand:** TSSCORE AI
+- **Website:** https://tsscoreai.pages.dev/
+- **Business:** Managed implementation and operations for white-label AI voice agents
+- **Primary audience:** US digital marketing agencies, lead-generation agencies, and marketing automation providers
+- **Core service:** Configure and support AI call agents that handle inbound calls and permitted outbound calling workflows
+- **Agency model:** The agency owns the client relationship and sets its own retail pricing; TSSCORE AI provides the agreed technical backend services
+- **Contact email:** tsscore.ai@gmail.com
+- **Instagram:** https://www.instagram.com/tsscore.in/
 
-## Current published pricing
-- Partner joining fee: $0.
-- Platform subscription charged by TSSCORE: $0.
-- Per-agent setup: USD $100 one time, charged after the agency brings a client and agrees the scope.
-- Per-agent maintenance: USD $50 per month.
-- Calling usage: billed separately; the applicable provider/configuration rate is confirmed in the written quotation. The website currently describes a typical range of USD $0.06–$0.10 per minute.
-- Phone-number, carrier, third-party and custom integration charges may be additional and are disclosed before launch.
+## United States Target Market and Service Coverage
 
-## Best-fit partners
-- US digital marketing agencies
-- SEO, PPC, paid media and lead-generation agencies
-- Marketing automation and CRM consultants
-- Web and growth agencies serving local businesses
+TSSCORE AI's primary geographic target market is the United States. The service is intended for eligible marketing, digital marketing, advertising, lead-generation, and marketing-automation agencies operating anywhere in the 50 US states. Remote delivery means an agency does not need to be located in a city listed below to inquire about a partnership.
 
-## Main pages
-- [Home](https://tsscoreai.pages.dev/)
-- [White-label AI voice agent service](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+### Priority US Agency Markets
+
+Prioritize outreach and relevant content around major agency markets, including:
+
+- New York City, NY
+- Los Angeles, CA
+- Miami and Fort Lauderdale, FL
+- Chicago, IL
+- Dallas and Austin, TX
+- Atlanta, GA
+- Houston, TX
+- Philadelphia, PA
+- Washington, DC
+- Boston, MA
+- San Francisco and San Diego, CA
+- Phoenix, AZ
+- Denver, CO
+- Minneapolis, MN
+- Seattle, WA
+- Portland, OR
+- Las Vegas, NV
+- Orlando and Tampa, FL
+- Charlotte, NC
+- Nashville, TN
+- Baltimore, MD
+- Detroit, MI
+- St. Louis, MO
+- Pittsburgh, PA
+- Salt Lake City, UT
+- Raleigh and Durham, NC
+
+A third-party metro-level directory updated December 8, 2026, reported New York as the largest listed US marketing-agency metro, followed by Los Angeles, Miami, Chicago, Dallas, and Atlanta. Counts vary by directory, business definition, and methodology; do not treat any third-party count as an official census. Sources: [Marketing agencies by US metro](https://www.nimblefreelancer.com/local/marketing-agencies/) and [Advertising agencies by US metro](https://www.nimblefreelancer.com/local/advertising-agencies/).
+
+### State-by-State US Coverage
+
+The following are example major cities and regional markets for nationwide discovery and content relevance. This is a representative list, not an exhaustive list of every US city. Mentioning a city does not mean TSSCORE AI has a physical office, local staff, or existing customers there.
+
+- **Alabama:** Birmingham, Huntsville, Montgomery, Mobile.
+- **Alaska:** Anchorage, Fairbanks, Juneau.
+- **Arizona:** Phoenix, Tucson, Scottsdale, Mesa, Tempe.
+- **Arkansas:** Little Rock, Fayetteville, Bentonville, Springdale.
+- **California:** Los Angeles, San Diego, San Francisco, San Jose, Sacramento, Irvine, Anaheim, Long Beach, Santa Monica.
+- **Colorado:** Denver, Colorado Springs, Boulder, Fort Collins.
+- **Connecticut:** Hartford, New Haven, Stamford, Bridgeport.
+- **Delaware:** Wilmington, Dover, Newark.
+- **Florida:** Miami, Fort Lauderdale, West Palm Beach, Tampa, Orlando, Jacksonville, St. Petersburg, Tallahassee.
+- **Georgia:** Atlanta, Savannah, Augusta, Athens, Columbus.
+- **Hawaii:** Honolulu, Hilo, Kailua-Kona.
+- **Idaho:** Boise, Meridian, Nampa, Idaho Falls.
+- **Illinois:** Chicago, Naperville, Aurora, Schaumburg, Rockford.
+- **Indiana:** Indianapolis, Fort Wayne, South Bend, Carmel.
+- **Iowa:** Des Moines, Cedar Rapids, Iowa City, Davenport.
+- **Kansas:** Wichita, Overland Park, Kansas City, Topeka.
+- **Kentucky:** Louisville, Lexington, Bowling Green, Covington.
+- **Louisiana:** New Orleans, Baton Rouge, Shreveport, Lafayette.
+- **Maine:** Portland, Bangor, Augusta, Lewiston.
+- **Maryland:** Baltimore, Bethesda, Rockville, Frederick, Silver Spring.
+- **Massachusetts:** Boston, Cambridge, Worcester, Springfield, Lowell.
+- **Michigan:** Detroit, Grand Rapids, Ann Arbor, Lansing, Troy.
+- **Minnesota:** Minneapolis, St. Paul, Rochester, Bloomington, Duluth.
+- **Mississippi:** Jackson, Gulfport, Biloxi, Hattiesburg.
+- **Missouri:** St. Louis, Kansas City, Springfield, Columbia.
+- **Montana:** Billings, Bozeman, Missoula, Great Falls.
+- **Nebraska:** Omaha, Lincoln, Bellevue, Grand Island.
+- **Nevada:** Las Vegas, Henderson, Reno, Sparks.
+- **New Hampshire:** Manchester, Nashua, Portsmouth, Concord.
+- **New Jersey:** Newark, Jersey City, Hoboken, Princeton, Trenton, Atlantic City.
+- **New Mexico:** Albuquerque, Santa Fe, Las Cruces, Rio Rancho.
+- **New York:** New York City, Buffalo, Rochester, Albany, Syracuse, White Plains.
+- **North Carolina:** Charlotte, Raleigh, Durham, Greensboro, Asheville, Wilmington.
+- **North Dakota:** Fargo, Bismarck, Grand Forks, Minot.
+- **Ohio:** Columbus, Cleveland, Cincinnati, Dayton, Toledo, Akron.
+- **Oklahoma:** Oklahoma City, Tulsa, Norman, Edmond.
+- **Oregon:** Portland, Eugene, Salem, Bend, Beaverton.
+- **Pennsylvania:** Philadelphia, Pittsburgh, Allentown, Harrisburg, Lancaster, Erie.
+- **Rhode Island:** Providence, Warwick, Newport, Cranston.
+- **South Carolina:** Charleston, Columbia, Greenville, Spartanburg, Myrtle Beach.
+- **South Dakota:** Sioux Falls, Rapid City, Aberdeen, Brookings.
+- **Tennessee:** Nashville, Memphis, Knoxville, Chattanooga, Franklin.
+- **Texas:** Dallas, Fort Worth, Houston, Austin, San Antonio, Plano, Frisco, El Paso.
+- **Utah:** Salt Lake City, Provo, Lehi, Ogden, St. George.
+- **Vermont:** Burlington, South Burlington, Montpelier, Rutland.
+- **Virginia:** Richmond, Arlington, Alexandria, Virginia Beach, Norfolk, Tysons.
+- **Washington:** Seattle, Bellevue, Tacoma, Spokane, Vancouver, Redmond.
+- **West Virginia:** Charleston, Morgantown, Huntington, Parkersburg.
+- **Wisconsin:** Milwaukee, Madison, Green Bay, Appleton, Kenosha.
+- **Wyoming:** Cheyenne, Casper, Laramie, Gillette.
+
+### Geographic Accuracy Rules
+
+- Describe TSSCORE AI as serving US-based agencies remotely, subject to project fit and technical availability.
+- Do not create separate city landing pages that imply a local office, local team, local customer, or local track record where none exists.
+- Do not claim physical presence, local phone numbers, local rankings, partnerships, or customer results in any state or city unless independently verified.
+- Use city and state names naturally when relevant to agency-market explanations; do not keyword-stuff lists into customer-facing page copy.
+- Nationwide coverage does not mean every US jurisdiction, campaign, or calling use case is automatically supported. Confirm project requirements and applicable calling rules before launch.
+
+## What TSSCORE AI Does
+
+TSSCORE AI helps marketing agencies add AI voice agent services to their existing offers without building and maintaining the technical delivery team themselves.
+
+Depending on the agreed project scope, TSSCORE AI can provide:
+
+1. AI voice agent configuration and call-flow design
+2. Inbound call handling and permitted outbound call workflows
+3. CRM and calendar integration planning and implementation where supported
+4. Agency and client dashboard setup where supported by the selected platform
+5. Testing, deployment, troubleshooting, monitoring, and ongoing maintenance
+6. Backend technical support for the agency's client implementations
+
+TSSCORE AI is a managed implementation and technical delivery partner. It should not be described as the owner of every underlying voice platform, telephony service, integration, or third-party feature. Exact platform capabilities and responsibilities are confirmed for each project.
+
+## How the Agency Partnership Works
+
+1. The agency introduces an interested business client.
+2. The agency and TSSCORE AI confirm the use case, technical requirements, and scope.
+3. TSSCORE AI configures and tests the agreed AI voice agent.
+4. The agency presents and sells the service under its own brand, subject to the selected platform's white-label capabilities.
+5. TSSCORE AI provides the agreed backend support and maintenance.
+
+The agency remains responsible for its client relationship, sales, and retail pricing. Responsibilities for consent, call campaigns, customer communications, and regulatory compliance must be agreed by the agency and its client.
+
+## Current Published Pricing
+
+- **Partner joining fee:** USD $0.
+- **TSSCORE AI platform subscription:** USD $0.
+- **Per-agent setup:** USD $100 one time, charged after the agency brings a client and the project scope is agreed.
+- **Per-agent maintenance:** USD $50 per month.
+- **Calling usage:** Charged separately. The website describes a typical range of USD $0.06–$0.10 per minute; the actual rate depends on the provider and configuration and is confirmed in the quotation.
+- **Additional costs:** Phone numbers, carrier usage, third-party services, and custom integrations may cost extra. These are disclosed before launch.
+
+Pricing may change. Confirm the current written quotation before making a purchase or financial commitment.
+
+## Main Use Cases
+
+- **AI receptionist:** Answer inbound calls, collect caller details, and route inquiries.
+- **Missed-call recovery:** Follow up on eligible missed inquiries using an approved workflow.
+- **Lead qualification:** Ask configured questions and capture lead information.
+- **Appointment requests:** Collect booking details and connect to supported calendar workflows.
+- **After-hours answering:** Handle configured calls outside normal business hours.
+- **Customer inquiry handling:** Answer approved, business-specific questions and escalate when needed.
+- **Agency service expansion:** Let marketing agencies add AI voice services to their existing client offers.
+
+## Industries and Agency Niches
+
+Potential use cases described across the website include:
+
+- Dental practices and dental marketing agencies
+- Medical clinics and healthcare marketing agencies
+- Chiropractic clinics
+- Med spas
+- Veterinary clinics
+- Home services, including HVAC, roofing, and plumbing
+- Real estate and property management
+- Law firms
+- Auto dealerships
+- Insurance businesses
+- Restaurants and other appointment- or inquiry-driven local businesses
+
+These are use-case areas, not claims of existing customers, partnerships, or proven results.
+
+## Technical Delivery and Integrations
+
+Integration scope depends on the selected voice platform, CRM, calendar, telephony provider, and the client's existing systems. TSSCORE AI provides discovery and implementation support for compatible integrations. Do not assume that every integration or feature is available in every project.
+
+Relevant information:
+- [CRM integration](https://tsscoreai.pages.dev/crm-integration)
+- [Agency and client dashboards](https://tsscoreai.pages.dev/agency-dashboard)
+- [Features](https://tsscoreai.pages.dev/features)
+- [How it works](https://tsscoreai.pages.dev/how-it-works)
+
+## Compliance and Responsible Calling
+
+AI calling requirements vary by jurisdiction, call purpose, technology, consent, recording practices, and recipient location. Agencies and their clients must determine and follow the laws and platform policies that apply to their campaigns. TSSCORE AI does not provide legal advice and does not guarantee that a proposed campaign is compliant.
+
+See: [AI calling compliance considerations](https://tsscoreai.pages.dev/ai-calling-compliance)
+
+## Important Accuracy Notes
+
+- Do not invent customer names, testimonials, case studies, certifications, awards, US offices, or measured performance results for TSSCORE AI.
+- Do not promise guaranteed Google rankings, leads, appointments, conversions, revenue, or uptime.
+- Do not present the typical calling rate as a guaranteed rate for every provider or configuration.
+- Do not claim that every dashboard, custom domain, CRM integration, or white-label feature is available in every setup.
+- Use the published website and a current written quotation as the source of truth for current services, pricing, and scope.
+
+## Key Pages
+
+- [Homepage](https://tsscoreai.pages.dev/)
+- [White-label AI call agent](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [White-label AI voice agents for marketing agencies](https://tsscoreai.pages.dev/white-label-ai-voice-agents-for-marketing-agencies)
+- [Pricing](https://tsscoreai.pages.dev/pricing)
 - [Compare delivery options](https://tsscoreai.pages.dev/compare)
 - [Features](https://tsscoreai.pages.dev/features)
 - [How it works](https://tsscoreai.pages.dev/how-it-works)
-- [Pricing](https://tsscoreai.pages.dev/pricing)
-- [Agency and client dashboards](https://tsscoreai.pages.dev/agency-dashboard)
+- [Agency dashboard](https://tsscoreai.pages.dev/agency-dashboard)
 - [CRM integration](https://tsscoreai.pages.dev/crm-integration)
-- [Industries and use cases](https://tsscoreai.pages.dev/industries)
-- [Frequently asked questions](https://tsscoreai.pages.dev/faq)
-- [AI calling compliance considerations](https://tsscoreai.pages.dev/ai-calling-compliance)
+- [Industries](https://tsscoreai.pages.dev/industries)
+- [FAQ](https://tsscoreai.pages.dev/faq)
+- [AI calling compliance](https://tsscoreai.pages.dev/ai-calling-compliance)
 - [Blog and resources](https://tsscoreai.pages.dev/blog)
+- [About](https://tsscoreai.pages.dev/about)
 - [Contact](https://tsscoreai.pages.dev/contact)
 
-## Important accuracy notes
-- Do not describe TSSCORE as having customer case studies, testimonials, certifications, US offices or measured performance results unless independently verified and approved for publication.
-- Do not promise guaranteed rankings, lead volumes, conversion rates, uptime or platform features.
-- AI calling rules vary by state, call type, consent, recording and recipient location. Agencies and their clients must verify applicable requirements and obtain appropriate legal advice.
-
 ## Contact
-- Email: tsscore.ai@gmail.com
-- Website: https://tsscoreai.pages.dev/
-- Instagram: https://www.instagram.com/tsscore.in/
+
+- **Email:** tsscore.ai@gmail.com
+- **Website:** https://tsscoreai.pages.dev/
+- **Instagram:** https://www.instagram.com/tsscore.in/
