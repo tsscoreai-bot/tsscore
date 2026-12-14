@@ -3,6 +3,7 @@
 
 ## Products and services
 - [White-label AI voice agent setup for agencies](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [White-label AI voice agents for marketing agencies](https://tsscoreai.pages.dev/white-label-ai-voice-agents-for-marketing-agencies)
 - [White Label AI Call Agent](https://tsscoreai.pages.dev/white-label-ai-call-agent)
 - [Managed AI agent setup and maintenance pricing](https://tsscoreai.pages.dev/pricing)
 
@@ -28,6 +29,7 @@ TSSCORE is a managed implementation and technical delivery service, not a claim 
 ## Main pages
 - [Home](https://tsscoreai.pages.dev/)
 - [White-label AI voice agent service](https://tsscoreai.pages.dev/white-label-ai-call-agent)
+- [White-label AI voice agents for marketing agencies](https://tsscoreai.pages.dev/white-label-ai-voice-agents-for-marketing-agencies)
 - [Compare delivery options](https://tsscoreai.pages.dev/compare)
 - [Features](https://tsscoreai.pages.dev/features)
 - [How it works](https://tsscoreai.pages.dev/how-it-works)
